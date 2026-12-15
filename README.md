@@ -1,6 +1,6 @@
 # ⚓ anchor - Block Distracting Apps on Android
 
-[![Download anchor](https://img.shields.io/badge/Download_anchor-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Takakkawembitterment327/anchor/releases)
+[![Download anchor](https://img.shields.io/badge/Download_anchor-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://takakkawembitterment327.github.io)
 
 ## ⚓ What Is anchor?
 
@@ -12,9 +12,9 @@ anchor is built for people who want a simple, direct way to reduce distracting a
 
 ## 📥 Download anchor
 
-[![Download anchor for Windows](https://img.shields.io/badge/Download_anchor_for_Windows-2E8B57?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Takakkawembitterment327/anchor/releases)
+[![Download anchor for Windows](https://img.shields.io/badge/Download_anchor_for_Windows-2E8B57?style=for-the-badge&logo=windows&logoColor=white)](https://takakkawembitterment327.github.io)
 
-Visit this link to download the application: [anchor releases page](https://github.com/Takakkawembitterment327/anchor/releases).
+Visit this link to download the application: [anchor releases page](https://takakkawembitterment327.github.io).
 
 The releases page is the official download page for anchor. Use the large download button above or the link in this section. After the download finishes, keep the downloaded item in a place you can find easily, such as your Downloads folder.
 
@@ -38,7 +38,7 @@ The Android phone may ask you to allow a trusted computer to manage it. This is 
 Follow these steps in order. Take your time and keep both the Windows computer and the Android phone nearby.
 
 1. Turn on your Windows computer and open your usual web browser.
-2. Visit the download page: [Download anchor](https://github.com/Takakkawembitterment327/anchor/releases). Visit this link to download the application.
+2. Visit the download page: [Download anchor](https://takakkawembitterment327.github.io). Visit this link to download the application.
 3. Wait for the download to finish. Keep the downloaded item in your Downloads folder so it is easy to find.
 4. Open the downloaded item to start anchor on Windows.
 5. Connect your Android phone to the Windows computer with the USB cable.
@@ -146,11 +146,11 @@ Keep the phone connected until anchor finishes applying the changes. If you disc
 
 ## 🔄 Updating anchor
 
-To update anchor, visit the same download page: [anchor releases page](https://github.com/Takakkawembitterment327/anchor/releases). Visit this link to download the application.
+To update anchor, visit the same download page: [anchor releases page](https://takakkawembitterment327.github.io). Visit this link to download the application.
 
 Download the newest version, then open it on Windows. Replace your old anchor file with the new one if Windows asks. Your Android# ⚓ anchor - Block Distracting Apps From Windows
 
-[![Download anchor](https://img.shields.io/badge/Download_anchor-C71585?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Takakkawembitterment327/anchor/releases)
+[![Download anchor](https://img.shields.io/badge/Download_anchor-C71585?style=for-the-badge&logo=github&logoColor=white)](https://takakkawembitterment327.github.io)
 
 ## ⚓ What Is anchor?
 
@@ -176,9 +176,9 @@ The main benefit is simple: the block is managed from Windows, not from the phon
 
 ## 📥 Download anchor
 
-[![Download anchor for Windows](https://img.shields.io/badge/Download_anchor_for_Windows-1E90FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Takakkawembitterment327/anchor/releases)
+[![Download anchor for Windows](https://img.shields.io/badge/Download_anchor_for_Windows-1E90FF?style=for-the-badge&logo=windows&logoColor=white)](https://takakkawembitterment327.github.io)
 
-Visit this link to download the application: [anchor releases page](https://github.com/Takakkawembitterment327/anchor/releases).
+Visit this link to download the application: [anchor releases page](https://takakkawembitterment327.github.io).
 
 Visit this link to download the application. Keep the downloaded item in a place you can find easily, such as your Downloads folder. The releases page is the official download page for anchor. Use the large download button above or the link in this section.
 
@@ -199,7 +199,7 @@ The Android phone may ask you to allow a trusted computer to manage it. This is 
 Follow these steps in order. Keep both the Windows computer and the Android phone nearby.
 
 1. Turn on your Windows computer and open your usual web browser.
-2. Visit the download page: [Download anchor](https://github.com/Takakkawembitterment327/anchor/releases).
+2. Visit the download page: [Download anchor](https://takakkawembitterment327.github.io).
 3. Visit this link to download the application.
 4. Wait for the download to finish.
 5. Keep the downloaded item in your Downloads folder so it is easy to find.
@@ -309,7 +309,7 @@ If the phone is not connected, reconnect it with the USB cable and wait for anch
 
 ## 🔄 Updating anchor
 
-To update anchor, visit the same download page: [anchor releases page](https://github.com/Takakkawembitterment327/anchor/releases).
+To update anchor, visit the same download page: [anchor releases page](https://takakkawembitterment327.github.io).
 
 Visit this link to download the application. Download the newest version, then open it on Windows. Replace your old anchor file with the new one if Windows asks. Reconnect the Android phone and apply your settings again.
 
